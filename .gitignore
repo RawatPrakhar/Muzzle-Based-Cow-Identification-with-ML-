@@ -1,2 +1,12 @@
 data/
 models/saved/
+dataset_raw/
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+results/
+models/
+*.pkl
+*.pt
+yolov8n.pt
+.DS_Store
+Thumbs.db
